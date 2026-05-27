@@ -8,7 +8,7 @@ load_dotenv()
 
 # Load PDF
 loader = OpenDataLoaderPDFLoader(
-    file_path=["/home/ramanuj/linux-practice/projects/production-rag/Array.pdf"],
+    file_path=["./Array.pdf"],
     format="text"
 )
 

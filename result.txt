@@ -1,0 +1,44 @@
+May 27, 2026 6:42:03 PM org.opendataloader.pdf.processors.DocumentProcessor preprocessing
+INFO: File name: /home/ramanuj/linux-practice/projects/production-rag/./Array.pdf
+May 27, 2026 6:42:05 PM org.opendataloader.pdf.processors.DocumentProcessor calculateDocumentInfo
+INFO: Number of pages: 18
+May 27, 2026 6:42:05 PM org.opendataloader.pdf.processors.DocumentProcessor calculateDocumentInfo
+INFO: Author: Lilesh Pathe
+May 27, 2026 6:42:05 PM org.opendataloader.pdf.processors.DocumentProcessor calculateDocumentInfo
+INFO: Title: 
+May 27, 2026 6:42:05 PM org.opendataloader.pdf.processors.DocumentProcessor calculateDocumentInfo
+INFO: Creation date: D:20250302213440+05'30'
+May 27, 2026 6:42:05 PM org.opendataloader.pdf.processors.DocumentProcessor calculateDocumentInfo
+INFO: Modification date: D:20250302213440+05'30'
+May 27, 2026 6:42:05 PM org.opendataloader.pdf.processors.DocumentProcessor processDocument
+INFO: Processing 18 pages with 1 threads
+May 27, 2026 6:42:06 PM org.opendataloader.pdf.text.TextGenerator writeToText
+INFO: Created /tmp/tmpwld5xn4k/Array.txt
+Loaded documents: 18
+Valid chunks: 29
+Texts: 29
+Embeddings: 29
+
+RAG Pipeline Results:
+
+Question: What is an array and what are its advantages?
+Answer: An array is a linear data structure used to store a fixed number of homogeneous elements at contiguous memory locations under a common name. Elements within an array can be accessed in constant time using their index.
+
+Regarding the advantages of arrays, the provided information lists "Advantages of Arrays" as a section header but does not contain the specific details or content describing those advantages.
+
+--------------------------------------------------
+Question: What are the operations that can be performed on an array?
+Answer: Based on the provided information, the operations that can be performed on an array include:
+
+*   **Updating:** Changing the value of an element at a specific index.
+*   **Sorting:** Arranging elements in a specific order.
+*   **Reversing:** Reversing the order of elements.
+*   **Merging:** Combining two arrays.
+*   **Deletion:** Removing an element at a specific index.
+*   **Searching:** Finding the position of a specific element using methods like Linear Search or Binary Search.
+
+--------------------------------------------------
+Question: What are the different types of arrays?
+Answer: The provided text mentions "Types of Arrays" as a heading, but it does not list or describe the specific types of arrays. Therefore, I do not know the answer based on the provided information.
+
+--------------------------------------------------
