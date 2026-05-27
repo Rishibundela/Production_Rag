@@ -1,0 +1,11 @@
+.venv/
+
+.env
+
+Array.pdf
+
+__pycache__/
+
+chroma_db/
+
+Array.pdf:Zone.Identifier
